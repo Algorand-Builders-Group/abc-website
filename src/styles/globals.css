@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --abc-bg: #ffffff;
+  --abc-fg: #0b0f0c;
+  --abc-green: #1fd067;
+  --abc-green-dark: #16a34a;
+  --abc-muted: #6b7280;
+  --abc-border: rgba(11, 15, 12, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  background-color: var(--abc-bg);
+  color: var(--abc-fg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
